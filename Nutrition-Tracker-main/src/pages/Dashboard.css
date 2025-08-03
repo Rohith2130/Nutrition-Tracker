@@ -1,0 +1,273 @@
+.dashboard-page {
+  display: flex;
+  min-height: 100vh;
+  background-color: var(--gray-light);
+}
+
+.dark .dashboard-page {
+  background-color: hsl(var(--background));
+}
+
+.dashboard-content {
+  flex: 1;
+  padding: 30px;
+  margin-left: 250px;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid hsl(var(--border));
+}
+
+.dashboard-header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: hsl(var(--foreground));
+  margin: 0;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.dark .dashboard-header h1 {
+  color: var(--text-light);
+}
+
+.food-recognition-section {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  padding: 25px;
+  margin-bottom: 30px;
+}
+
+.dark .food-recognition-section {
+  background-color: hsl(var(--card));
+  color: hsl(var(--card-foreground));
+}
+
+.section-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: var(--text-color);
+}
+
+.dark .section-title {
+  color: var(--text-light);
+}
+
+.recognized-foods-container {
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: var(--gray-light);
+}
+
+.dark .recognized-foods-container {
+  background-color: hsl(var(--muted));
+}
+
+.recognized-foods-container h3 {
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+}
+
+.recognized-foods-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.recognized-food-card {
+  flex: 1 1 calc(50% - 15px);
+  min-width: 300px;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: white;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.dark .recognized-food-card {
+  background-color: hsl(var(--card));
+  color: hsl(var(--card-foreground));
+}
+
+.recognized-food-info {
+  flex: 1;
+}
+
+.recognized-food-info h4 {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.nutrition-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.nutrition-fact {
+  background-color: white;
+  padding: 6px 10px;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.dark .nutrition-fact {
+  background-color: hsl(var(--secondary));
+  color: hsl(var(--secondary-foreground));
+}
+
+.nutrition-fact .label {
+  font-weight: 600;
+  margin-right: 5px;
+}
+
+.mt-4 {
+  margin-top: 1rem;
+}
+
+.meal-list-container {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  padding: 25px;
+}
+
+.dark .meal-list-container {
+  background-color: hsl(var(--card));
+  color: hsl(var(--card-foreground));
+}
+
+.nutrition-summary {
+  background-color: var(--card);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow-md);
+}
+
+.nutrition-summary h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: var(--foreground);
+}
+
+.nutrition-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.nutrition-card {
+  background-color: var(--secondary);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nutrition-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.nutrition-icon {
+  font-size: 1.5rem;
+  width: 3rem;
+  height: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: var(--accent);
+  color: var(--accent-foreground);
+}
+
+.nutrition-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.nutrition-value {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--foreground);
+}
+
+.nutrition-label {
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+}
+
+.progress-bar {
+  height: 6px;
+  background-color: var(--muted);
+  border-radius: 3px;
+  overflow: hidden;
+  margin: 0.5rem 0;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.3s ease, background-color 0.3s ease;
+}
+
+.progress-fill.calories {
+  background: linear-gradient(90deg, #ff6b6b, #ff8e8e);
+}
+
+.progress-fill.protein {
+  background: linear-gradient(90deg, #4dabf7, #74c0fc);
+}
+
+.progress-fill.carbs {
+  background: linear-gradient(90deg, #51cf66, #8ce99a);
+}
+
+.progress-fill.fat {
+  background: linear-gradient(90deg, #fcc419, #ffd43b);
+}
+
+.progress-text {
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+}
+
+@media (max-width: 768px) {
+  .dashboard-content {
+    margin-left: 60px;
+    padding: 15px;
+  }
+  
+  .dashboard-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+  
+  .recognized-food-card {
+    flex: 1 1 100%;
+  }
+  
+  .nutrition-facts {
+    margin-bottom: 15px;
+  }
+}

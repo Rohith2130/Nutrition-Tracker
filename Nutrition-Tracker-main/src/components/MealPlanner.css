@@ -1,0 +1,282 @@
+.meal-planner {
+  background-color: var(--card);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-md);
+  transition: all 0.3s ease;
+}
+
+.dark .meal-planner {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.meal-day-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.meal-day-nutrition {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.nutrition-pill {
+  background-color: var(--muted);
+  border-radius: 16px;
+  padding: 4px 12px;
+  font-size: 0.875rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.nutrition-label {
+  color: var(--muted-foreground);
+  transition: color 0.3s ease;
+}
+
+.nutrition-value {
+  font-weight: 600;
+  color: var(--foreground);
+  transition: color 0.3s ease;
+}
+
+.add-meal-form {
+  display: grid;
+  gap: 1rem;
+  background-color: var(--secondary-color);
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+
+.form-row {
+  margin-bottom: 12px;
+}
+
+.form-row-multi {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.form-group label {
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+  transition: color 0.3s ease;
+}
+
+.meal-input {
+  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background-color: var(--input);
+  color: var(--foreground);
+  transition: all 0.2s ease;
+}
+
+.meal-input:focus {
+  outline: none;
+  border-color: var(--accent-color);
+  box-shadow: 0 0 0 2px rgba(var(--accent-color), 0.1);
+}
+
+.meal-input:hover {
+  border-color: var(--accent);
+}
+
+.btn-add-meal {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.planned-meals {
+  margin-top: 16px;
+}
+
+.meals-table {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.day-meals {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.meal-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background-color: var(--secondary-color);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  transition: all 0.3s ease;
+}
+
+.meal-item:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.meal-info {
+  flex: 1;
+}
+
+.meal-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-color);
+  margin-bottom: 0.5rem;
+}
+
+.meal-macros {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.meal-macros span {
+  font-size: 0.875rem;
+  color: var(--text-color);
+  background-color: var(--muted);
+  padding: 0.25rem 0.75rem;
+  border-radius: 1rem;
+}
+
+.meal-timestamp {
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+  margin-bottom: 0.5rem;
+}
+
+.delete-meal-btn {
+  background-color: var(--destructive);
+  color: var(--destructive-foreground);
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 500;
+}
+
+.delete-meal-btn:hover {
+  background-color: var(--destructive);
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.add-meal-btn {
+  width: 100%;
+  padding: 1rem;
+  background-color: var(--accent-color);
+  color: var(--accent-foreground);
+  border: none;
+  border-radius: var(--radius);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.add-meal-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+  opacity: 0.9;
+}
+
+.no-meals {
+  text-align: center;
+  color: var(--muted-foreground);
+  padding: 2rem;
+  font-style: italic;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  margin-top: 1rem;
+}
+
+.cancel-btn, .save-btn {
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius);
+  font-weight: 500;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.cancel-btn {
+  background-color: var(--muted);
+  color: var(--muted-foreground);
+  border: none;
+}
+
+.save-btn {
+  background-color: var(--accent-color);
+  color: var(--accent-foreground);
+  border: none;
+}
+
+.cancel-btn:hover, .save-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .meal-planner {
+    padding: 1rem;
+  }
+
+  .meal-item {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .delete-meal-btn {
+    width: 100%;
+  }
+
+  .form-buttons {
+    flex-direction: column;
+  }
+
+  .cancel-btn, .save-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .form-row-multi {
+    grid-template-columns: 1fr;
+  }
+  
+  .meal-day-nutrition {
+    margin-bottom: 12px;
+  }
+  
+  .meal-day-summary {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+}
